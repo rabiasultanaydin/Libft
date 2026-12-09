@@ -1,7 +1,18 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_itoa.c                                          :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: raaydin <raaydin@student.42kocaeli.co      +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/09 18:51:45 by raaydin           #+#    #+#             */
+/*   Updated: 2026/12/09 18:52:34 by raaydin          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 int	ft_numberlen(long number)
 {
 	int	i;
-
 
 	if (number <= 0)
 		i = 1;
@@ -17,7 +28,7 @@ int	ft_numberlen(long number)
 
 char	*ft_itoa(int n)
 {
-	int	i;
+	int		i;
 	long	number;
 	char	*s;
 
