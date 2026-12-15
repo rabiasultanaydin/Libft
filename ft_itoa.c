@@ -10,6 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
 int	ft_numberlen(long number)
 {
 	int	i;
@@ -45,11 +47,11 @@ char	*ft_itoa(int n)
 	}
 	if (number == 0)
 		s[0] = '0';
-	while (i > 0)
+	while (number > 0)
 	{
 		i--;
 		s[i] = (number % 10) + '0';
-		number /= 0;
+		number /= 10;
 	}
 	return (s);
 }

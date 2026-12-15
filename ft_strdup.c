@@ -19,7 +19,7 @@ char	*ft_strdup(const char *s)
 	char	*p;
 
 	len = ft_strlen(s);
-	p = malloc(len * 1);
+	p = malloc(len + 1);
 	if (!p)
 		return (NULL);
 	i = 0;

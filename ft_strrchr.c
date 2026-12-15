@@ -10,6 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
 char	*ft_strrchr(const char *s, int c)
 {
 	int			i;
@@ -19,13 +21,13 @@ char	*ft_strrchr(const char *s, int c)
 	last = NULL;
 	while (s[i])
 	{
-		if (s[i] == c)
+		if (s[i] == (char)c)
 		{
 			last = &s[i];
 		}
 		i++;
 	}
-	if (c == '\0')
-		return (&s[i]);
-	return (last);
+	if ((char)c == '\0')
+		return ((char *)&s[i]);
+	return ((char *)last);
 }

@@ -16,24 +16,20 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	size_t	i;
 	size_t	s_len;
-	size_t	p_len;
 	char	*p;
 
 	if (!s)
 		return (NULL);
 	s_len = ft_strlen(s);
-	p_len = 0;
-	if ((size_t)start > s_len)
-	{
-		p_len = s_len - (size_t)start;
-		if (p_len > len)
-			p_len = len;
-	}
-	p = malloc(p_len + 1);
+	if ((size_t)start >= s_len)
+		len = 0;
+	else if (len > s_len - (size_t)start)
+		len = s_len - (size_t)start;
+	p = (char *)malloc(sizeof(char) * len + 1);
 	if (!p)
 		return (NULL);
 	i = 0;
-	while (i < p_len)
+	while (i < len)
 	{
 		p[i] = s[(size_t)start + i];
 		i++;
