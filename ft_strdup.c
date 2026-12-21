@@ -28,5 +28,6 @@ char	*ft_strdup(const char *s)
 		p[i] = s[i];
 		i++;
 	}
+	p[i] = '\0';
 	return (p);
 }
