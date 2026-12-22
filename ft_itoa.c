@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-int	ft_numberlen(long number)
+static int	numberlen(long number)
 {
 	int	i;
 
@@ -35,7 +35,7 @@ char	*ft_itoa(int n)
 	char	*s;
 
 	number = n;
-	i = ft_numberlen(number);
+	i = numberlen(number);
 	s = malloc(i + 1);
 	if (!s)
 		return (NULL);
