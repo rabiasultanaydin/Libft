@@ -22,13 +22,6 @@ Proje sonunda `libft.a` isimli statik bir kütüphane oluşturulur. Bu kütüpha
 
 ## Derleme ve Kullanım (Instructions)
 
-### Projenin İndirilmesi
-
-```bash
-git clone REPOSITORY_URL
-cd libft
-```
-
 ### Kütüphanenin Derlenmesi
 
 ```bash
