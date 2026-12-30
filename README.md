@@ -163,7 +163,7 @@ Bu yapı sayesinde her düğüm kendi verisini (`content`) ve sonraki düğümü
 
 Proje sürecinde yararlanılan kaynaklar:
 
-- [42 Libft Subject]
+- 42 Libft Subject
 - [Linux Manual Pages](https://man7.org/linux/man-pages/)
 - [C Reference](https://en.cppreference.com/w/c.html)
 - [GNU C Library Documentation](https://www.gnu.org/software/libc/manual/)
