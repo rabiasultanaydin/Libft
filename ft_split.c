@@ -1,6 +1,6 @@
 #include "libft.h"
 
-size_t	count(char const *s, char c)
+static size_t	count(char const *s, char c)
 {
 	size_t	i;
 	size_t	count;
@@ -19,7 +19,7 @@ size_t	count(char const *s, char c)
 	return (count);
 }
 
-char	*word(char const *s, char c)
+static char	*word(char const *s, char c)
 {
 	int	len;
 
@@ -29,7 +29,7 @@ char	*word(char const *s, char c)
 	return (ft_substr(s, 0, len));
 }
 
-void	tab_free(char **tab, int j)
+static void	tab_free(char **tab, int j)
 {
 	while (j > 0)
 	{
