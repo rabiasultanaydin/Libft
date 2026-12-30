@@ -23,7 +23,7 @@ char	*ft_strdup(const char *s)
 	if (!p)
 		return (NULL);
 	i = 0;
-	while (i <= len)
+	while (i < len)
 	{
 		p[i] = s[i];
 		i++;
