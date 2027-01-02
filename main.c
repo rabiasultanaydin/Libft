@@ -96,22 +96,22 @@ int	main(void)
 	//ft_memmove
 	char dest[] = "rabia";
 	char *src = "selam";
-        ft_memmove(dest, src, 3);
-        printf("%s\n", dest);
+    ft_memmove(dest, src, 3);
+    printf("%s\n", dest);
 	
 
 	//ft_strlcpy
 	char dest[] = "rabia";
-        char *src = "selam";
-        int i = ft_strlcpy(dest, src, 3);
-        printf("%d\n", i);
+    char *src = "selam";
+    int i = ft_strlcpy(dest, src, 3);
+    printf("%d\n", i);
 
 
 	//ft_strlcat
 	char dest[] = "rabia";
-        char *src = "selam";
-        int i = ft_strlcat(dest, src, 12);
-        printf("%d\n", i);
+    char *src = "selam";
+    int i = ft_strlcat(dest, src, 12);
+    printf("%d\n", i);
 
 
 	//ft_toupper
@@ -140,9 +140,9 @@ int	main(void)
 
 	//ft_strncmp
 	char *s1 = "rabia";
-        char *s2 = "rabis";
-        int i = ft_strncmp(s1, s2, 6);
-        printf("%d\n", i);
+    char *s2 = "rabis";
+    int i = ft_strncmp(s1, s2, 6);
+    printf("%d\n", i);
 
 
 	//ft_memchr
